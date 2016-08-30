@@ -1,0 +1,1 @@
+LDAP could not be used outside of the University Network
