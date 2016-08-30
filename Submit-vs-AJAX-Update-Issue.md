@@ -1,0 +1,1 @@
+At first, the `submit()` method was used to refresh the page after a language change. When switching to navigation bar buttons, this method could no longer be used. Instead of submitting the HTML form, an AJAX update on both navigation bar and content was performed.
